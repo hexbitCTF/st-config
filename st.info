@@ -180,6 +180,7 @@ st-mono| simpleterm monocolor,
 	tbc=\E[3g,
 	tsl=\E]0;,
 	xenl,
+	Xsixel,
 	vpa=\E[%i%p1%dd,
 # XTerm extensions
 	rmxx=\E[29m,
